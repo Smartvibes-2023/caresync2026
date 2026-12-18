@@ -100,7 +100,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "insert into ctrl.audit_log( adf_run_id, table_id,stage,status,start_time) values('@{pipeline().parameters.adf_run_id}','@{item().table_id}','Source_To_Silver'.'In_Process',SYSUTCDATETIME())",
+											"value": "INSERT INTO ctrl.audit_log\n(adf_run_id,table_id,stage,status,start_time)VALUES\n(\n    '@{pipeline().parameters.adf_run_id}',\n    @{item().table_id},\n    'SOURCE_TO_SILVER',\n    'IN_PROGRESS',\n    SYSUTCDATETIME()\n);",
 											"type": "Expression"
 										}
 									}
