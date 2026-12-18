@@ -1,9 +1,17 @@
 {
-	"name": "Parquet1",
+	"name": "LS_Parquet",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "LS_AzureDataLakeStorage",
 			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"container": {
+				"type": "string"
+			},
+			"folder": {
+				"type": "string"
+			}
 		},
 		"annotations": [],
 		"type": "Parquet",

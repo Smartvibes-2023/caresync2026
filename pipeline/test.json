@@ -46,7 +46,7 @@
 				],
 				"outputs": [
 					{
-						"referenceName": "Parquet1",
+						"referenceName": "LS_Parquet",
 						"type": "DatasetReference"
 					}
 				]
