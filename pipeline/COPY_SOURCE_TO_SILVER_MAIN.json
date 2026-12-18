@@ -13,6 +13,7 @@
 					"secureOutput": false,
 					"secureInput": false
 				},
+				"userProperties": [],
 				"typeProperties": {
 					"source": {
 						"type": "AzureSqlSource",
@@ -99,7 +100,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "insert into ctrl.audit_log( adf_run_id, table_id,stage,status,start_time) values('@{item().adf_run_id}','@{item().table_id}','Source_To_Silver'.'In_Process',SYSUTCDATETIME())",
+											"value": "insert into ctrl.audit_log( adf_run_id, table_id,stage,status,start_time) values('@{pipeline().parameters.adf_run_id}','@{item().table_id}','Source_To_Silver'.'In_Process',SYSUTCDATETIME())",
 											"type": "Expression"
 										}
 									}
